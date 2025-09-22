@@ -1,4 +1,7 @@
 [build]
+  # Base directory - thư mục chứa package.json
+  base = "CornerfiveConnect"
+  
   # Build command - chỉ build frontend
   command = "npm run build:client"
   
