@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CORNERFIVE PTE. LTD. - Software Development & Mobile Gaming</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'rohan-red': '#EF4444',
+                    },
+                    animation: {
+                        'float': 'float 3s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .tech-bg {
+            background-image: 
+                radial-gradient(circle at 25% 25%, rgba(0,0,0,0.02) 1px, transparent 1px),
+                radial-gradient(circle at 75% 75%, rgba(0,0,0,0.02) 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #000000 0%, #374151 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="font-inter bg-white text-gray-900 overflow-x-hidden">
+    <!-- @COMPONENT: Header Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Company Logo -->
+                <div class="flex items-center space-x-3">
+                    <!-- Pentagon Logo Shape -->
+                    <div class="w-8 h-8 relative">
+                        <svg viewBox="0 0 100 100" class="w-full h-full">
+                            <polygon points="50,10 90,35 75,85 25,85 10,35" 
+                                     fill="none" stroke="#000000" stroke-width="6" 
+                                     class="transition-all duration-300 hover:stroke-rohan-red"/>
+                        </svg>
+                    </div>
+                    <span class="text-xl font-bold tracking-wide">CORNERFIVE</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-black transition-colors font-medium">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-black transition-colors font-medium">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-black transition-colors font-medium">Services</a>
+                    <a href="#portfolio" class="text-gray-700 hover:text-black transition-colors font-medium">Portfolio</a>
+                    <a href="#contact" class="text-gray-700 hover:text-black transition-colors font-medium">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2" data-mobile-menu-toggle>
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div class="md:hidden mt-4 pb-4 border-t border-gray-100 hidden" data-mobile-menu>
+                <div class="flex flex-col space-y-3 pt-4">
+                    <a href="#home" class="text-gray-700 hover:text-black transition-colors font-medium">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-black transition-colors font-medium">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-black transition-colors font-medium">Services</a>
+                    <a href="#portfolio" class="text-gray-700 hover:text-black transition-colors font-medium">Portfolio</a>
+                    <a href="#contact" class="text-gray-700 hover:text-black transition-colors font-medium">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- @END_COMPONENT: Header Navigation -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section id="home" class="pt-20 pb-16 tech-bg min-h-screen flex items-center">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Content -->
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <div class="inline-flex items-center space-x-2 bg-gray-50 rounded-full px-4 py-2 text-sm font-medium text-gray-600">
+                            <i class="fas fa-map-marker-alt text-rohan-red"></i>
+                            <span>Based in Singapore</span>
+                        </div>
+                        <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                            <span class="gradient-text">CORNERFIVE</span><br>
+                            <span class="text-gray-700">PTE. LTD.</span>
+                        </h1>
+                        <p class="text-xl text-gray-600 leading-relaxed max-w-lg">
+                            Pioneering software development and mobile gaming solutions for global enterprises and consumers.
+                        </p>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#services" class="bg-black text-white px-8 py-4 rounded-lg font-semibold hover:bg-gray-800 transition-colors inline-flex items-center justify-center space-x-2">
+                            <span>Our Services</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="border-2 border-black text-black px-8 py-4 rounded-lg font-semibold hover:bg-black hover:text-white transition-colors inline-flex items-center justify-center space-x-2">
+                            <span>Get in Touch</span>
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Visual Element -->
+                <div class="relative">
+                    <div class="bg-gray-50 rounded-2xl p-8 relative overflow-hidden">
+                        <!-- Code/Tech Visual -->
+                        <div class="space-y-4 text-sm font-mono text-gray-400">
+                            <div class="flex items-center space-x-2">
+                                <span class="w-3 h-3 bg-rohan-red rounded-full"></span>
+                                <span class="w-3 h-3 bg-yellow-400 rounded-full"></span>
+                                <span class="w-3 h-3 bg-green-400 rounded-full"></span>
+                            </div>
+                            <div class="space-y-2">
+                                <div class="text-gray-600">// Enterprise Solutions</div>
+                                <div><span class="text-blue-600">class</span> <span class="text-purple-600">CRMSystem</span> {</div>
+                                <div class="ml-4">customerManagement();</div>
+                                <div class="ml-4">salesTracking();</div>
+                                <div>}</div>
+                                <div class="mt-4 text-gray-600">// Mobile Gaming</div>
+                                <div><span class="text-green-600">function</span> <span class="text-blue-600">launchGame</span>() {</div>
+                                <div class="ml-4">globalDistribution();</div>
+                                <div class="ml-4">playerEngagement++;</div>
+                                <div>}</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Floating Elements -->
+                        <div class="absolute -top-4 -right-4 w-20 h-20 bg-black/5 rounded-full animate-pulse-slow"></div>
+                        <div class="absolute -bottom-4 -left-4 w-16 h-16 bg-rohan-red/10 rounded-full animate-float"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">About CORNERFIVE</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    We are a Singapore-based technology company focused on delivering innovative software solutions and mobile gaming experiences to businesses and consumers worldwide.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-semibold">Our Mission</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        CORNERFIVE operates in the field of Software Development and Applications. We create robust internal systems like CRM (Customer Relationship Management) and ERP (Enterprise Resource Planning) tools for businesses, available both on web and mobile platforms.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        Beyond enterprise solutions, we're expanding into the mobile gaming industry with plans to launch our own games across Southeast Asian markets, building on our successful global distribution of RoHan M.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-rohan-red">2024</div>
+                            <div class="text-gray-600">Established</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-rohan-red">5+</div>
+                            <div class="text-gray-600">Countries Served</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Company Values -->
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div class="w-12 h-12 bg-black rounded-lg flex items-center justify-center">
+                                <i class="fas fa-lightbulb text-white text-xl"></i>
+                            </div>
+                            <h4 class="text-xl font-semibold">Innovation</h4>
+                        </div>
+                        <p class="text-gray-600">Cutting-edge solutions that drive business transformation and gaming excellence.</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div class="w-12 h-12 bg-rohan-red rounded-lg flex items-center justify-center">
+                                <i class="fas fa-globe text-white text-xl"></i>
+                            </div>
+                            <h4 class="text-xl font-semibold">Global Reach</h4>
+                        </div>
+                        <p class="text-gray-600">Expanding our presence across Asia-Pacific with strategic partnerships worldwide.</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div class="w-12 h-12 bg-gray-800 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-handshake text-white text-xl"></i>
+                            </div>
+                            <h4 class="text-xl font-semibold">Partnership</h4>
+                        </div>
+                        <p class="text-gray-600">Building lasting relationships with clients and partners for mutual success.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: About Section -->
+
+    <!-- @COMPONENT: Services Section -->
+    <section id="services" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    We offer comprehensive software development and mobile gaming solutions tailored to meet diverse business needs and entertainment markets.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Enterprise Software Development -->
+                <div class="bg-white border border-gray-200 rounded-2xl p-8 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-16 h-16 bg-black rounded-xl flex items-center justify-center">
+                            <i class="fas fa-laptop-code text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold">Enterprise Software Development</h3>
+                            <p class="text-gray-600">Custom business solutions</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        We specialize in developing and maintaining internal systems for businesses, focusing on CRM and ERP solutions that streamline operations and enhance productivity.
+                    </p>
+                    
+                    <div class="space-y-4 mb-6">
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check-circle text-green-500"></i>
+                            <span>Customer Relationship Management (CRM)</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check-circle text-green-500"></i>
+                            <span>Enterprise Resource Planning (ERP)</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check-circle text-green-500"></i>
+                            <span>Web & Mobile Applications</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check-circle text-green-500"></i>
+                            <span>System Integration & Maintenance</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">React</span>
+                        <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Node.js</span>
+                        <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Python</span>
+                        <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">AWS</span>
+                    </div>
+                </div>
+                
+                <!-- Mobile Game Development -->
+                <div class="bg-gradient-to-br from-gray-900 to-black text-white rounded-2xl p-8 hover:shadow-xl transition-shadow duration-300 relative overflow-hidden">
+                    <!-- RoHan Style Background -->
+                    <div class="absolute inset-0 opacity-10">
+                        <div class="absolute top-10 right-10 text-6xl font-bold text-rohan-red transform rotate-12">M</div>
+                        <div class="absolute bottom-10 left-10 w-20 h-20 border-2 border-rohan-red rounded-full"></div>
+                    </div>
+                    
+                    <div class="relative z-10">
+                        <div class="flex items-center space-x-4 mb-6">
+                            <div class="w-16 h-16 bg-rohan-red rounded-xl flex items-center justify-center">
+                                <i class="fas fa-gamepad text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold">Mobile Game Development</h3>
+                                <p class="text-gray-300">Global gaming solutions</p>
+                            </div>
+                        </div>
+                        
+                        <p class="text-gray-300 mb-6 leading-relaxed">
+                            Our gaming division focuses on developing and globally distributing mobile games across Southeast Asian markets, with expertise in MMORPGs and strategic partnerships.
+                        </p>
+                        
+                        <div class="space-y-4 mb-6">
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-star text-rohan-red"></i>
+                                <span>RoHan M Global Distribution</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-star text-rohan-red"></i>
+                                <span>Original Game Development</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-star text-rohan-red"></i>
+                                <span>Southeast Asian Market Launch</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-star text-rohan-red"></i>
+                                <span>International Publishing</span>
+                            </div>
+                        </div>
+                        
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-rohan-red/20 text-rohan-red px-3 py-1 rounded-full text-sm border border-rohan-red/30">Unity</span>
+                            <span class="bg-rohan-red/20 text-rohan-red px-3 py-1 rounded-full text-sm border border-rohan-red/30">Unreal Engine</span>
+                            <span class="bg-rohan-red/20 text-rohan-red px-3 py-1 rounded-full text-sm border border-rohan-red/30">iOS/Android</span>
+                            <span class="bg-rohan-red/20 text-rohan-red px-3 py-1 rounded-full text-sm border border-rohan-red/30">Global Deploy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Services Section -->
+
+    <!-- @COMPONENT: Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Portfolio</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Showcasing our expertise through successful enterprise solutions and mobile gaming ventures across global markets.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- RoHan M Feature -->
+                <div class="bg-black rounded-2xl p-8 text-white relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-rohan-red/20 to-transparent"></div>
+                    <div class="relative z-10">
+                        <div class="flex items-center space-x-4 mb-6">
+                            <!-- RoHan Logo Style -->
+                            <div class="text-4xl font-bold text-white relative">
+                                <span class="relative z-10">RoHan</span>
+                                <span class="text-rohan-red text-6xl absolute -top-2 -right-2 z-0 opacity-50">M</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">RoHan M Global Distribution</h3>
+                        <p class="text-gray-300 mb-6 leading-relaxed">
+                            Successfully managing the global distribution of RoHan M, a popular Korean MMORPG mobile game, expanding its reach across international markets with localized content and marketing strategies.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-rohan-red/30 text-rohan-red px-3 py-1 rounded-full text-sm">MMORPG</span>
+                            <span class="bg-rohan-red/30 text-rohan-red px-3 py-1 rounded-full text-sm">Global Launch</span>
+                            <span class="bg-rohan-red/30 text-rohan-red px-3 py-1 rounded-full text-sm">Multi-language</span>
+                        </div>
+                        <div class="text-sm text-gray-400">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            Korea, Singapore, Thailand, and expanding
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Enterprise Solutions -->
+                <div class="bg-white border border-gray-200 rounded-2xl p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-building text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold">Enterprise Solutions Portfolio</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        We've delivered comprehensive CRM and ERP solutions for businesses across various industries, helping them streamline operations and improve efficiency through custom web and mobile applications.
+                    </p>
+                    
+                    <div class="space-y-4 mb-6">
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-users text-blue-500"></i>
+                                <span class="font-medium">CRM Systems</span>
+                            </div>
+                            <span class="text-sm text-gray-500">15+ Projects</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-chart-line text-green-500"></i>
+                                <span class="font-medium">ERP Solutions</span>
+                            </div>
+                            <span class="text-sm text-gray-500">10+ Implementations</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-mobile-alt text-purple-500"></i>
+                                <span class="font-medium">Mobile Apps</span>
+                            </div>
+                            <span class="text-sm text-gray-500">8+ Platforms</span>
+                        </div>
+                    </div>
+                    
+                    <div class="text-sm text-gray-500">
+                        <i class="fas fa-industry mr-2"></i>
+                        Manufacturing, Healthcare, Finance, Retail
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Portfolio Section -->
+
+    <!-- @COMPONENT: Global Presence Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Global Presence</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Headquartered in Singapore with strategic partnerships and operations spanning across multiple continents.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 lg:grid-cols-6 gap-6">
+                <!-- Headquarters -->
+                <div class="col-span-2 bg-gradient-to-br from-black to-gray-800 text-white rounded-xl p-6 relative overflow-hidden">
+                    <div class="absolute top-4 right-4">
+                        <i class="fas fa-building text-3xl text-white/20"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="text-lg font-semibold mb-2">Headquarters</h3>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <i class="fas fa-map-marker-alt text-rohan-red"></i>
+                            <span class="font-bold">Singapore</span>
+                        </div>
+                        <p class="text-sm text-gray-300">CORNERFIVE PTE. LTD.</p>
+                        <p class="text-sm text-gray-300">Strategic Asian Hub</p>
+                    </div>
+                </div>
+                
+                <!-- Partner Locations -->
+                <div class="bg-white border border-gray-200 rounded-xl p-4 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-8 h-8 mx-auto mb-3 bg-red-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-flag text-red-500"></i>
+                    </div>
+                    <h4 class="font-semibold mb-1">Korea</h4>
+                    <p class="text-sm text-gray-500">Gaming Partner</p>
+                </div>
+                
+                <div class="bg-white border border-gray-200 rounded-xl p-4 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-8 h-8 mx-auto mb-3 bg-blue-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-torii-gate text-blue-500"></i>
+                    </div>
+                    <h4 class="font-semibold mb-1">Japan</h4>
+                    <p class="text-sm text-gray-500">Tech Alliance</p>
+                </div>
+                
+                <div class="bg-white border border-gray-200 rounded-xl p-4 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-8 h-8 mx-auto mb-3 bg-green-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-temple text-green-500"></i>
+                    </div>
+                    <h4 class="font-semibold mb-1">Thailand</h4>
+                    <p class="text-sm text-gray-500">Regional Office</p>
+                </div>
+                
+                <div class="bg-white border border-gray-200 rounded-xl p-4 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-8 h-8 mx-auto mb-3 bg-purple-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-maple-leaf text-purple-500"></i>
+                    </div>
+                    <h4 class="font-semibold mb-1">Canada</h4>
+                    <p class="text-sm text-gray-500">Development Hub</p>
+                </div>
+                
+                <div class="bg-white border border-gray-200 rounded-xl p-4 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-8 h-8 mx-auto mb-3 bg-indigo-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-flag-usa text-indigo-500"></i>
+                    </div>
+                    <h4 class="font-semibold mb-1">USA</h4>
+                    <p class="text-sm text-gray-500">Market Expansion</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Global Presence Section -->
+
+    <!-- @COMPONENT: Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Get in Touch</h2>
+                    <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                        Ready to transform your business with our software solutions or explore gaming partnerships? Let's discuss your project.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-12">
+                    <!-- Contact Form -->
+                    <div class="bg-white rounded-2xl p-8 shadow-sm">
+                        <h3 class="text-2xl font-semibold mb-6">Send us a message</h3>
+                        <form class="space-y-6" data-contact-form>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                    <input type="text" name="firstName" required 
+                                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-black focus:border-transparent transition-colors" 
+                                           data-mock="true" placeholder="John">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                    <input type="text" name="lastName" required 
+                                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-black focus:border-transparent transition-colors" 
+                                           data-mock="true" placeholder="Doe">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                <input type="email" name="email" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-black focus:border-transparent transition-colors" 
+                                       data-mock="true" placeholder="john@company.com">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Service Interest</label>
+                                <select name="service" required 
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-black focus:border-transparent transition-colors">
+                                    <option value="">Select a service</option>
+                                    <option value="enterprise">Enterprise Software Development</option>
+                                    <option value="crm">CRM Solutions</option>
+                                    <option value="erp">ERP Systems</option>
+                                    <option value="mobile">Mobile App Development</option>
+                                    <option value="gaming">Mobile Gaming Partnership</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                                <textarea name="message" rows="4" required 
+                                          class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-black focus:border-transparent transition-colors resize-none" 
+                                          data-mock="true" placeholder="Tell us about your project requirements..."></textarea>
+                            </div>
+                            
+                            <button type="submit" 
+                                    class="w-full bg-black text-white font-semibold py-4 rounded-lg hover:bg-gray-800 transition-colors" 
+                                    data-event="click:handleSubmit" 
+                                    data-implementation="Should validate form before submission">
+                                Send Message
+                                <i class="fas fa-paper-plane ml-2"></i>
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact Information -->
+                    <div class="space-y-8">
+                        <div>
+                            <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+                            <div class="space-y-6">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 bg-black rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-map-marker-alt text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-lg">Headquarters</h4>
+                                        <p class="text-gray-600">Singapore</p>
+                                        <p class="text-sm text-gray-500">CORNERFIVE PTE. LTD.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 bg-rohan-red rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-envelope text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-lg">Email</h4>
+                                        <p class="text-gray-600" data-mock="true">info@cornerfive.com</p>
+                                        <p class="text-sm text-gray-500">Business inquiries</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 bg-gray-800 rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-gamepad text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-lg">Gaming Division</h4>
+                                        <p class="text-gray-600" data-mock="true">gaming@cornerfive.com</p>
+                                        <p class="text-sm text-gray-500">RoHan M & partnerships</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Business Hours -->
+                        <div class="bg-white rounded-xl p-6 shadow-sm">
+                            <h4 class="font-semibold text-lg mb-4">Business Hours</h4>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-gray-600">Monday - Friday</span>
+                                    <span class="font-medium">9:00 AM - 6:00 PM SGT</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-600">Saturday</span>
+                                    <span class="font-medium">10:00 AM - 2:00 PM SGT</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-600">Sunday</span>
+                                    <span class="font-medium">Closed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-8 h-8 relative">
+                            <svg viewBox="0 0 100 100" class="w-full h-full">
+                                <polygon points="50,10 90,35 75,85 25,85 10,35" 
+                                         fill="none" stroke="#FFFFFF" stroke-width="6"/>
+                            </svg>
+                        </div>
+                        <span class="text-xl font-bold">CORNERFIVE PTE. LTD.</span>
+                    </div>
+                    <p class="text-gray-300 mb-4 max-w-md">
+                        Pioneering software development and mobile gaming solutions for global enterprises and consumers, based in Singapore.
+                    </p>
+                    <div class="text-sm text-gray-400">
+                        <p>Singapore-based technology company</p>
+                        <p>Established 2024</p>
+                    </div>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#services" class="hover:text-white transition-colors">CRM Development</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">ERP Solutions</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Mobile Apps</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">System Integration</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Mobile Gaming</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Company -->
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#portfolio" class="hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors" data-mock="true">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors" data-mock="true">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">
+                    © 2024 CORNERFIVE PTE. LTD. All rights reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors" data-mock="true">
+                        <i class="fab fa-linkedin text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors" data-mock="true">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors" data-mock="true">
+                        <i class="fab fa-github text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        // Mobile menu functionality
+        (function() {
+            const menuToggle = document.querySelector('[data-mobile-menu-toggle]');
+            const mobileMenu = document.querySelector('[data-mobile-menu]');
+            
+            if (menuToggle && mobileMenu) {
+                menuToggle.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                    const icon = this.querySelector('i');
+                    icon.classList.toggle('fa-bars');
+                    icon.classList.toggle('fa-times');
+                });
+            }
+        })();
+
+        // Smooth scrolling for navigation links
+        (function() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        const offsetTop = target.offsetTop - 80; // Account for fixed header
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        })();
+
+        // Contact form handling
+        (function() {
+            const contactForm = document.querySelector('[data-contact-form]');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // TODO: Implement form submission logic
+                    alert('Thank you for your message! We will get back to you soon.');
+                });
+            }
+        })();
+
+        // Header background on scroll
+        (function() {
+            const header = document.querySelector('header');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 50) {
+                    header.classList.add('bg-white/98');
+                    header.classList.add('shadow-sm');
+                } else {
+                    header.classList.remove('bg-white/98');
+                    header.classList.remove('shadow-sm');
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
